@@ -72,28 +72,28 @@ From e-commerce platforms and admin dashboards to mobile apps and Chrome extensi
   <section>
     <h2>Featured Projects</h2>
     <p>
-      <a href="azstore.mdfaizanahmad.in" target="_blank">
+      <a href="azstore.mdfaizanahmad.in" >
         <img
           src="https://img.shields.io/badge/🛒_MyAZStore-Live-success?style=for-the-badge"
           alt="MyAZStore"
         />
       </a>
-      <a href="https://luman-studio.vercel.app" target="_blank">
+      <a href="https://luman-studio.vercel.app" >
         <img
           src="https://img.shields.io/badge/🎨_Luman_Studio-Live-blue?style=for-the-badge"
           alt="Luman Studio"
         />
       </a>
-      <a href="https://luman-hotel.vercel.app" target="_blank">
+      <a href="https://luman-hotel.vercel.app" >
         <img
           src="https://img.shields.io/badge/🏨_Luman_Hotel-Live-orange?style=for-the-badge"
           alt="Luman Hotel"
         />
       </a>
-      <a href="https://school-demo-sepia.vercel.app" target="_blank">
+      <a href="https://trip-pulse-gamma.vercel.app" >
         <img
-          src="https://img.shields.io/badge/🏫_School_Demo-Live-purple?style=for-the-badge"
-          alt="School Management Demo"
+          src="https://res.cloudinary.com/dyefyrszz/image/upload/v1793800681/Header_tp_n2mywm.png"
+          alt="Trip Pulse"
         />
       </a>
     </p>
