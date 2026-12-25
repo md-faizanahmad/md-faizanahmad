@@ -86,13 +86,13 @@ From e-commerce platforms and admin dashboards to mobile apps and Chrome extensi
       </a>
       <a href="https://devtool-kit-plum.vercel.app" >
         <img
-          src="https://img.shields.io/badge/👩🏻‍💻_Dev-Tool-Kit-green?style=for-the-badge"
+          src="https://img.shields.io/badge/⚙️_Dev_Tool-Kit-green?style=for-the-badge"
           alt="DevTool-Kit-Plum"
         />
       </a>
       <a href="https://trip-pulse-gamma.vercel.app" >
         <img
-          src="https://img.shields.io/badge/✈️_Trip-Pulse-sky?style=for-the-badge"
+          src="https://img.shields.io/badge/✈️_Trip_Pulse-sky?style=for-the-badge"
           alt="Trip Pulse"
         />
       </a>
