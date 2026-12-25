@@ -23,12 +23,12 @@
 
   <!-- Experience -->
  <p>
-  <strong>2+ Years of Experience</strong>
-  &nbsp;•&nbsp; <strong>Frontend & Full Stack Development</strong>
-  &nbsp;•&nbsp; <strong>Web & Mobile Applications</strong>
-  &nbsp;•&nbsp; <strong>Chrome Extension Development</strong>
-  &nbsp;•&nbsp; <strong>Open to Opportunities</strong>
+  💼 <strong>2+ Years Experience</strong>
+  &nbsp;•&nbsp; ⚛️ <strong>Web Development</strong>
+  &nbsp;•&nbsp; 📱 <strong>Mobile Apps</strong>
+  &nbsp;•&nbsp; 🧩 <strong>Chrome Extensions</strong>
 </p>
+
   <!-- About -->
   <section>
     <h2>React Developer | React • Next.js • JavaScript • TypeScript • Tailwind</h2>
