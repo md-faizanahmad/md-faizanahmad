@@ -13,12 +13,13 @@
   <h1 >Hello, I'm Md Faizan Ahmad. </h1>
 
   <!-- Animated Role -->
-  <p>
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&duration=3500&pause=1200&color=F5F5F5&background=00000000&vCenter=true&width=700&lines=React+Developer;Next.js+Developer;Full+Stack+Web+Developer;Building+Production+Ready+Applications"
-      alt="Professional roles animation"
-      width="100%"
-    />
-  </p>
+<p>
+  <img
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&duration=3500&pause=1200&color=38BDF8&background=00000000&vCenter=true&width=700&lines=React+Developer;Next.js+Developer;Full+Stack+Web+Developer;Building+Production+Ready+Applications"
+    alt="Professional roles animation"
+    width="100%"
+  />
+</p>
 
   <!-- Experience -->
   <p>
