@@ -53,7 +53,7 @@ From e-commerce platforms and admin dashboards to mobile apps and Chrome extensi
           alt="LinkedIn Profile"
         />
       </a>
-      <a href="https://instagram.com/webgrowth_studio">
+      <a href="https://instagram.com/whois_fzn">
         <img
           src="https://img.shields.io/badge/Instagram-@webgrowth__studio-E4405F?style=for-the-badge&logo=instagram"
           alt="Instagram Profile"
