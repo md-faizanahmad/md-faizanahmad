@@ -33,19 +33,10 @@
   <section>
     <h2>React & Full Stack Developer
 </h2>
-    <p>
-      I enjoy building web applications that solve real problems and provide a
-      smooth user experience. Over the past 2+ years, I've worked with React,
-      Next.js,TypeScript, Node.js, Express, and MongoDB to create projects
-      ranging from e-commerce platforms and admin dashboards to authentication
-      systems and business applications.
+    <p>I build modern web and mobile applications using React, Next.js, TypeScript, and Node.js. With 2+ years of experience, I focus on building scalable products, intuitive interfaces, and reliable application architectures.
+From e-commerce platforms and admin dashboards to mobile apps and Chrome extensions, I turn ideas into production-ready software.
     </p>
-    <p>
-      I focus on writing clean, maintainable code, building reusable
-      components, integrating APIs, and improving performance. Most of my work
-      revolves around turning ideas into responsive, production-ready
-      applications that are fast, scalable, and easy to use.
-    </p>
+
   </section>
 
   <!-- Social Links -->
