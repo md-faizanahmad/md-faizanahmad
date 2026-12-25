@@ -84,12 +84,12 @@ From e-commerce platforms and admin dashboards to mobile apps and Chrome extensi
           alt="Luman Studio"
         />
       </a>
-      <a href="https://luman-hotel.vercel.app" >
+      <!-- <a href="https://luman-hotel.vercel.app" >
         <img
           src="https://img.shields.io/badge/🏨_Luman_Hotel-Live-orange?style=for-the-badge"
           alt="Luman Hotel"
         />
-      </a>
+      </a> -->
       <a href="https://trip-pulse-gamma.vercel.app" >
         <img
           src="https://img.shields.io/badge/✈️_Trip-Pulse-sky?style=for-the-badge"
