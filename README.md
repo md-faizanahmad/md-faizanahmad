@@ -245,7 +245,7 @@ From e-commerce platforms and admin dashboards to mobile apps and Chrome extensi
 ---
 <article>
 
-### 🏫 School Management & Admission Website — Demo
+<!-- ### 🏫 School Management & Admission Website — Demo
 
 **Live:** <a href="https://school-demo-sepia.vercel.app">Live Demo</a>
 
@@ -292,6 +292,39 @@ From e-commerce platforms and admin dashboards to mobile apps and Chrome extensi
 | 🔍 | SEO-Optimized Pages |
 
 </article>
+ -->
+
+
+### 🧩 DevToolKit — Developer Productivity Toolkit
+
+**Live:** <a href="https://devtool-kit-plum.vercel.app">Visit DevToolKit</a> 
+&nbsp;•&nbsp;
+**Repository:** <a href="https://github.com/md-faizanahmad/dev-tool-kit">GitHub</a>
+
+<p>
+  <img
+    src="https://res.cloudinary.com/dyefyrszz/image/upload/v1796744142/extension_zghogq.png"
+    alt="DevToolKit developer productivity toolkit and Chrome extension"
+    width="100%"
+  />
+</p>
+
+#### Tech Stack
+
+<p>
+  <img
+    src="https://skillicons.dev/icons?i=react,ts,vite,tailwindcss&theme=dark"
+    alt="React, TypeScript, Vite and Tailwind CSS"
+  />
+</p>
+
+| Feature | Description |
+| :--- | :--- |
+| 🛠️ | Developer Productivity Tools |
+| ⚡ | Fast, Responsive Interface |
+| 🧩 | Chrome Extension (Manifest V3) |
+| 🔄 | State Management with Zustand |
+| 🧪 | Unit & Component Testing |
 
 ---
 </section>
