@@ -53,12 +53,12 @@ From e-commerce platforms and admin dashboards to mobile apps and Chrome extensi
           alt="LinkedIn Profile"
         />
       </a>
-      <a href="https://instagram.com/whois_fzn">
+      <!-- <a href="https://instagram.com/whois_fzn">
         <img
           src="https://img.shields.io/badge/Instagram-@webgrowth__studio-E4405F?style=for-the-badge&logo=instagram"
           alt="Instagram Profile"
         />
-      </a>
+      </a> -->
       <a href="mailto:md.faizan.ahmad.web@gmail.com">
         <img
           src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail"
