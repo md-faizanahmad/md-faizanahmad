@@ -92,7 +92,7 @@ From e-commerce platforms and admin dashboards to mobile apps and Chrome extensi
       </a>
       <a href="https://trip-pulse-gamma.vercel.app" >
         <img
-          src="https://res.cloudinary.com/dyefyrszz/image/upload/v1793800681/Header_tp_n2mywm.png"
+          src="https://img.shields.io/badge/✈️_Trip-Pulse-sky?style=for-the-badge"
           alt="Trip Pulse"
         />
       </a>
